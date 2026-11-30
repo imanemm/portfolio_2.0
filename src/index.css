@@ -30,3 +30,7 @@
   --muted: #e3cf9f;
   --red: #ff7468;
 }
+
+body {
+  @apply bg-bg text-ink font-sans;
+}
