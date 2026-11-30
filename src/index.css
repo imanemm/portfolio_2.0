@@ -15,12 +15,28 @@
   --font-mono: 'Space Mono', monospace;
   --font-sans: 'DM Sans', system-ui, sans-serif;
 }
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  section[id] { scroll-margin-top: var(--header-h); }
+}
+
 :root {
   --bg: #fae3ac;
   --surface: #fff3d6;
   --ink: #1c1a17;
   --muted: #3d352c;
   --red: #d12128;
+  --header-h: 5rem;
 }
 
 [data-theme='dark'] {
@@ -32,5 +48,5 @@
 }
 
 body {
-  @apply bg-bg text-ink font-sans;
+  @apply bg-bg font-sans text-ink;
 }
