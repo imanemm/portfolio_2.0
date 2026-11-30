@@ -1,0 +1,32 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-red: var(--red);
+  --color-red-block: #d12128;
+  --color-navy: #01344f;
+  --color-sky: #9cc5c1;
+  --font-display: 'Alfa Slab One', serif;
+  --font-mono: 'Space Mono', monospace;
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+}
+:root {
+  --bg: #fae3ac;
+  --surface: #fff3d6;
+  --ink: #1c1a17;
+  --muted: #3d352c;
+  --red: #d12128;
+}
+
+[data-theme='dark'] {
+  --bg: #0e1a24;
+  --surface: #152635;
+  --ink: #fae3ac;
+  --muted: #e3cf9f;
+  --red: #ff7468;
+}
