@@ -1,24 +1,30 @@
-function Header() {
-    return (
-        <nav>
-            <div id="logo">
-                <a href="#top">Imanemm</a>
-            </div>
+import Logo from './Logo'
+import { sections } from '../content/sections'
 
-            <ul>
-                <li><a href="#about">Liner Notes</a></li>
-                <li><a href="#tour">Tour Dates</a></li>
-                <li><a href="#crate">The Crate</a></li>
-                <li><a href="#acts">Opening Acts</a></li>
-                <li><a href="#book">Book Me</a></li>
-            </ul>
+function Header() {
+  return (
+    <header className='sticky top-0 z-50 border-b-2 border-ink bg-bg'>
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-8 py-4">
+            <Logo />
+
+            <nav aria-label='Sections'>
+                <ul className='flex flex-wrap gap-x-5 text-sm font-mono uppercase tracking-wider'>
+                    {sections.map((section) => (
+                        <li key={section.id}>
+                            <a href={`#${section.id}`} className='inline-flex min-h-11 items-center hover:text-red'>
+                                {section.label}
+                            </a>
+                        </li>
+                    ))}
+                </ul>
+            </nav>
 
             <div>
-                <a href="">Flip to Side B - FR</a>
-                <a href="">Night Show</a>
+                {/* EN/FR + Night toggles */}
             </div>
-        </nav>
-    )
+        </div>
+    </header>
+  )
 }
 
 export default Header
