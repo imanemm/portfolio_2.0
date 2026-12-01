@@ -11,34 +11,36 @@ export type Link = {
 }
 
 export type TourDate = {
-    dates: BilingualText
-    venue: BilingualText
-    role: BilingualText
-    city: string
-    shortNote: BilingualText
-    current: boolean
+  id: string
+  dates: BilingualText
+  venue: BilingualText
+  role: BilingualText
+  city: string
+  shortNote: BilingualText
+  current: boolean
 }
 
 export type Act = {
-    name: BilingualText
-    role: BilingualText
-    when: BilingualText
-    note: BilingualText
-    styleChoice: 'red' | 'cream' | 'navy'
+  id: string
+  name: BilingualText
+  role: BilingualText
+  when: BilingualText
+  note: BilingualText
+  styleChoice: 'red' | 'cream' | 'navy'
 }
 
 export type Credit = {
-    label: BilingualText
-    value: BilingualText
+  label: BilingualText
+  value: BilingualText
 }
 
 export type Project = {
-    id: string                  
-    title: BilingualText
-    genre: BilingualText
-    status: BilingualText
-    description: BilingualText
-    stack: string[]             
-    links: Link[]               
-    sleeveArt: 'circles' | 'burst' | 'stripes' | 'soon'
+  id: string
+  title: BilingualText
+  genre: BilingualText
+  status: BilingualText
+  description: BilingualText
+  stack: string[]
+  links: Link[]
+  sleeveArt: 'circles' | 'burst' | 'stripes' | 'soon'
 }
