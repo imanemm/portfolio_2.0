@@ -27,7 +27,9 @@
     }
   }
 
-  section[id] { scroll-margin-top: var(--header-h); }
+  section[id] {
+    scroll-margin-top: var(--header-h);
+  }
 }
 
 :root {
