@@ -21,7 +21,7 @@ function Header() {
 
   return (
     <header className="sticky top-0 z-50 border-b-2 border-ink bg-bg">
-      <div className="mx-auto flex max-w-dvw flex-wrap items-center justify-around gap-4 px-12 py-4">
+      <div className="mx-auto flex max-w-dvw flex-wrap items-center justify-between gap-4 px-16 py-4">
         <Logo />
 
         <nav aria-label="Sections">

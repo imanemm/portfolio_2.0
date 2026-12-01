@@ -32,11 +32,12 @@ function SectionHeading({ id, subtitle, tone = 'default' }: SectionHeadingProps)
         {t(section.labelKey)}
       </h2>
       {subtitle && (
-        <p className={`mt-2 text-sm font-mono uppercase tracking-wider ${onColor ? 'text-[#FAE3AC]' : 'text-muted'}`}>
-            {t(subtitle)}
+        <p
+          className={`mt-2 font-mono text-sm tracking-wider uppercase ${onColor ? 'text-[#FAE3AC]' : 'text-muted'}`}
+        >
+          {t(subtitle)}
         </p>
-      )
-      }
+      )}
     </div>
   )
 }
