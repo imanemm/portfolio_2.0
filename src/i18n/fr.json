@@ -1,7 +1,7 @@
 {
   "nav": {
     "about": "Notes de pochette",
-    "tour": "Tournée",
+    "tour": "Dates de la tournée",
     "crate": "Le bac",
     "acts": "Premières parties",
     "book": "Réservez-moi"
@@ -14,5 +14,16 @@
   },
   "logo": {
     "label": "Imane, retour en haut"
+  },
+  "about": {
+    "p1": "Salut, je m'appelle Imane, mais tu peux m'appeler Manie. Je suis en troisième année de génie logiciel (coop) à l'Université d'Ottawa, et Java est ma tonalité préférée.",
+    "p2": "J'adore apprendre et explorer de nouvelles technologies, surtout le développement de jeux et le développement full-stack. J'aime aussi rassembler les gens, comme en lançant une section ColorStack à l'Université d'Ottawa.",
+    "p3": "Je suis toujours partante pour de nouvelles expériences, des conférences tech à l'apprentissage de la simulation spatiale avec Orbit North.",
+    "p4": "En dehors du travail, j'apprends la guitare électrique, je chante au karaoké, je fais du pixel art et je cherche le meilleur bubble tea d'Ottawa.",
+    "credits": "Crédits"
+  },
+  "tour": {
+    "p1": "La où j'ai joué",
+    "nowTouring": "En tournée"
   }
 }
