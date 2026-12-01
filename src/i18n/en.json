@@ -1,0 +1,18 @@
+{
+  "nav": {
+    "about": "Liner notes",
+    "tour": "Tour dates",
+    "crate": "The Crate",
+    "acts": "Opening acts",
+    "book": "Book me"
+  },
+  "toggles": {
+    "toFrench": "Side B ~ FR",
+    "toEnglish": "Side A ~ EN",
+    "toNight": "Night show",
+    "toDay": "Day Show"
+  },
+  "logo": {
+    "label": "Imane, back to top"
+  }
+}

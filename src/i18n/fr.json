@@ -1,0 +1,18 @@
+{
+  "nav": {
+    "about": "Notes de pochette",
+    "tour": "Tournée",
+    "crate": "Le bac",
+    "acts": "Premières parties",
+    "book": "Réservez-moi"
+  },
+  "toggles": {
+    "toFrench": "Face B ~ FR",
+    "toEnglish": "Face A ~ EN",
+    "toNight": "Spectable de nuit",
+    "toDay": "Spectable de jour"
+  },
+  "logo": {
+    "label": "Imane, retour en haut"
+  }
+}
