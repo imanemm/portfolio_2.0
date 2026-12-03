@@ -10,7 +10,8 @@
     "toFrench": "Side B ~ FR",
     "toEnglish": "Side A ~ EN",
     "toNight": "Night show",
-    "toDay": "Day Show"
+    "toDay": "Day Show",
+    "resume": "View resume"
   },
   "logo": {
     "label": "Imane, back to top"
@@ -25,5 +26,29 @@
   "tour": {
     "p1": "Where I've played",
     "nowTouring": "Now touring"
+  },
+  "hero": {
+    "title": "Imane Moussa Marou",
+    "subtitle": "Aka Manie ~ Software engineering ~ uOttawa",
+    "p1": "I write code the way I make playlists: with care, curiosity and a little personality.",
+    "nowPlaying": "Now playing",
+    "projects": "Flip through my projects",
+    "book": "Book me",
+    "tracklist": "Tracklist",
+    "tracklistSubtitle": "Drop the needle",
+    "playing": "Playing"
+  },
+  "acts": {
+    "subtitle": "Community and leadership"
+  },
+  "book": {
+    "description": "Always looking for the next track: new projects, creative ideas or opportunities. Hit play and say hi.",
+    "email": "Email me",
+    "linkedin": "Linkedin",
+    "github": "Github"
+  },
+  "footer": {
+    "copyright" : "Pressed in Ottawa/Gatineau ~ © 2026 Imane Moussa Marou",
+    "stack": "Built with React, Vite and Typescript"
   }
 }

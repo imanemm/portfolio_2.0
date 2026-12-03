@@ -1,7 +1,7 @@
 {
   "nav": {
     "about": "Notes de pochette",
-    "tour": "Dates de la tournée",
+    "tour": "Dates de tournée",
     "crate": "Le bac",
     "acts": "Premières parties",
     "book": "Réservez-moi"
@@ -10,7 +10,8 @@
     "toFrench": "Face B ~ FR",
     "toEnglish": "Face A ~ EN",
     "toNight": "Spectable de nuit",
-    "toDay": "Spectable de jour"
+    "toDay": "Spectable de jour",
+    "resume": "Voir mon CV"
   },
   "logo": {
     "label": "Imane, retour en haut"
@@ -25,5 +26,29 @@
   "tour": {
     "p1": "La où j'ai joué",
     "nowTouring": "En tournée"
+  },
+  "hero": {
+    "title": "Imane Moussa Marou",
+    "subtitle": "Alias Manie ~ Génie logiciel ~ uOttawa",
+    "p1": "J'écris du code comme je fais mes playlists : avec soin, curiosité et un brin de personnalité.",
+    "nowPlaying": "En lecture",
+    "projects": "Fouiller mes projects",
+    "book": "Me réserver",
+    "tracklist": "Pistes",
+    "tracklistSubtitle": "Posez l'aiguille",
+    "playing": "En lecture"
+  },
+  "acts": {
+    "subtitle": "Communauté et leadership"
+  },
+  "book": {
+    "description": "Toujours à la recherche de la prochaine piste : nouveaux projets, idées créatives ou opportunités. Appuie sur play et dis bonjour.",
+    "email": "M'écrire",
+    "linkedin": "Linkedin",
+    "github": "Github"
+  },
+  "footer": {
+    "copyright" : "Pressé à Ottawa/Gatineau ~ © 2026 Imane Moussa Marou",
+    "stack": "Conçu avec React, Vite et Typescript"
   }
 }

@@ -26,7 +26,7 @@ export type Act = {
   role: BilingualText
   when: BilingualText
   note: BilingualText
-  styleChoice: 'red' | 'cream' | 'navy'
+  styleChoice?: 'red' | 'navy' | 'cream'
 }
 
 export type Credit = {
