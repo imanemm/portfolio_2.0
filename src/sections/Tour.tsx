@@ -8,7 +8,7 @@ function Tour() {
   const { t } = useTranslation()
 
   return (
-    <section id="tour" aria-labelledby="tour-title" className="px-8 py-24 border-2 border-black">
+    <section id="tour" aria-labelledby="tour-title" className="border-2 border-black px-8 py-24">
       <div className="mx-auto max-w-7xl">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <SectionHeading id="tour" color="red" />

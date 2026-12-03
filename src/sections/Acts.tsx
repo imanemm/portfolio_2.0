@@ -14,7 +14,7 @@ function Acts() {
   const { t } = useTranslation()
 
   return (
-    <section id="acts" className="flex flex-col bg-sky px-8 py-24 border-2 border-black">
+    <section id="acts" className="flex flex-col border-2 border-black bg-sky px-8 py-24">
       <div className="px-16">
         <SectionHeading id="acts" />
         <h3 className="font-mono text-lg tracking-wider text-navy uppercase">
