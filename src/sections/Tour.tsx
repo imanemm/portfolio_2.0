@@ -33,10 +33,10 @@ function Tour() {
                 <p className="text-muted">{localize(shortNote)}</p>
 
                 {current && (
-                <span className="w-max mt-2 rotate-6 border-[3px] border-ink bg-red-block px-3 py-1 font-mono text-xs font-bold tracking-widest text-[#FAE3AC] uppercase">
-                  {t('tour.nowTouring')}
-                </span>
-              )}
+                  <span className="mt-2 w-max rotate-6 border-[3px] border-ink bg-red-block px-3 py-1 font-mono text-xs font-bold tracking-widest text-[#FAE3AC] uppercase">
+                    {t('tour.nowTouring')}
+                  </span>
+                )}
               </div>
 
               <p className="w-full font-mono text-base text-muted uppercase md:w-32 md:shrink-0 md:text-end">

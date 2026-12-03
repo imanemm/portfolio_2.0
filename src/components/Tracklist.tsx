@@ -3,8 +3,8 @@ import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 export default function Tracklist() {
-    const { t } = useTranslation()
-    const [playing, setPlaying] = useState<string | null>(null)
+  const { t } = useTranslation()
+  const [playing, setPlaying] = useState<string | null>(null)
 
   return (
     <div className="flex h-full w-lg flex-col justify-between gap-4 border-2 border-ink bg-surface px-4 py-4">

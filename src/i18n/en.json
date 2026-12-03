@@ -48,7 +48,7 @@
     "github": "Github"
   },
   "footer": {
-    "copyright" : "Pressed in Ottawa/Gatineau ~ © 2026 Imane Moussa Marou",
+    "copyright": "Pressed in Ottawa/Gatineau ~ © 2026 Imane Moussa Marou",
     "stack": "Built with React, Vite and Typescript"
   }
 }
