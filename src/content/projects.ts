@@ -10,7 +10,7 @@ export const projects: Project[] = [
         genre: {
             en: 'Full-Stack',
             fr: 'Full-Stack'
-        }
+        },
         status: {
             en: 'In the studio - demo early 2027',
             fr: 'En studio - démo début 2027'
@@ -19,17 +19,22 @@ export const projects: Project[] = [
             en: 'Your  life, told through music. A multi-user journaling app where every entry carries a mood and a song, with light and dark mode and a one-click demo login.',
             fr: 'Votre vie, racontée en musique. Une application de journal multi-utilisateur où chaque entrée a une humeur et une chanson, avec modes clair et sombre et connexion démo en un clic.'
         },
-        stack: ['React', 'TypeScript', 'TailwindCSS', 'Spring Boot', 'PostgreSQL', 'Docker']
+        stack: ['React', 'TypeScript', 'TailwindCSS', 'Spring Boot', 'PostgreSQL', 'Docker'],
+    
         links: [
             {
-                label: 'View code',
+                label: {
+                    en: 'View code',
+                    fr: 'Voir le code'
+                },
+                    
                 url: 'https://github.com/imanemm/musejournal'
             },
             {
                 label: {
                     en: 'Live demo',
                     fr: 'Démo en direct'
-                }
+                },
                 url: 'https://github.com/imanemm/musejournal'
             }
         ],
@@ -44,7 +49,7 @@ export const projects: Project[] = [
         genre: {
             en: 'Front-End',
             fr: 'Front-End'
-        }
+        },
         status: {
             en: 'Released - December 2026',
             fr: 'Sortie - Décembre 2026'
@@ -81,7 +86,7 @@ export const projects: Project[] = [
         genre: {
             en: 'Mobile App',
             fr: 'Application mobile'
-        }
+        },
         status: {
             en: 'Released - Fall 2025',
             fr: 'Sortie - Fall 2025'
@@ -125,7 +130,7 @@ export const projects: Project[] = [
         },
         description: {
             en: 'New records land in the crate as I ship them.',
-            fr: 'Les nouveaux disques arrivent dans le bac dès qu’ils sont prêts.
+            fr: 'Les nouveaux disques arrivent dans le bac dès qu’ils sont prêts.'
         },
         stack: [],
         links: [
