@@ -6,7 +6,7 @@ import { useLocalize } from '../hooks/useLocalize'
 const styleClasses: Record<'red' | 'navy' | 'cream', string> = {
   red: 'bg-red-block text-[#FAE3AC] -rotate-2',
   navy: 'bg-navy text-[#FAE3AC] -rotate-2',
-  cream: 'bg-[#fff3d6] text-black rotate-2',
+  cream: 'bg-[#fff3d6] text-[#1C1A17] rotate-2',
 }
 
 function Acts() {
@@ -14,7 +14,7 @@ function Acts() {
   const { t } = useTranslation()
 
   return (
-    <section id="acts" className="flex flex-col bg-sky px-8 py-24">
+    <section id="acts" className="flex flex-col border-2 border-[#1C1A17] bg-sky px-8 py-24">
       <div className="px-16">
         <SectionHeading id="acts" />
         <h3 className="font-mono text-lg tracking-wider text-navy uppercase">
@@ -27,7 +27,7 @@ function Acts() {
             key={id}
             className={`gap 4 m-4 flex w-1/4 flex-col gap-1 border-6 border-ink px-4 py-4 shadow-[6px_6px_0_var(--color-ink)] ${styleClasses[styleChoice ?? 'cream']}`}
           >
-            <span className="relative -top-10 left-1/4 h-10 w-30 -rotate-6 items-center justify-center border border-black bg-yellow-200 opacity-50"></span>
+            <span className="relative -top-10 left-1/4 h-10 w-30 -rotate-6 items-center justify-center border border-[#1C1A17] bg-yellow-200 opacity-50"></span>
             <p className="font-mono text-sm uppercase">{localize(when)}</p>
             <h3 className="font-display text-2xl">{localize(name)}</h3>
             <p className="text-smuppercase font-mono">{localize(role)}</p>

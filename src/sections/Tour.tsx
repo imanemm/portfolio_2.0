@@ -8,7 +8,11 @@ function Tour() {
   const { t } = useTranslation()
 
   return (
-    <section id="tour" aria-labelledby="tour-title" className="px-8 py-24">
+    <section
+      id="tour"
+      aria-labelledby="tour-title"
+      className="border-2 border-[#1C1A17] px-8 py-24"
+    >
       <div className="mx-auto max-w-7xl">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <SectionHeading id="tour" color="red" />
@@ -33,10 +37,10 @@ function Tour() {
                 <p className="text-muted">{localize(shortNote)}</p>
 
                 {current && (
-                <span className="w-max mt-2 rotate-6 border-[3px] border-ink bg-red-block px-3 py-1 font-mono text-xs font-bold tracking-widest text-[#FAE3AC] uppercase">
-                  {t('tour.nowTouring')}
-                </span>
-              )}
+                  <span className="mt-2 w-max rotate-6 border-[3px] border-ink bg-red-block px-3 py-1 font-mono text-xs font-bold tracking-widest text-[#FAE3AC] uppercase">
+                    {t('tour.nowTouring')}
+                  </span>
+                )}
               </div>
 
               <p className="w-full font-mono text-base text-muted uppercase md:w-32 md:shrink-0 md:text-end">

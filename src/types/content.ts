@@ -6,7 +6,7 @@ export type BilingualText = {
 }
 
 export type Link = {
-  label: BilingualText,
+  label: BilingualText
   url: string
 }
 

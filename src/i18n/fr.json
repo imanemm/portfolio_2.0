@@ -10,8 +10,7 @@
     "toFrench": "Face B ~ FR",
     "toEnglish": "Face A ~ EN",
     "toNight": "Spectable de nuit",
-    "toDay": "Spectable de jour",
-    "resume": "Voir mon CV"
+    "toDay": "Spectable de jour"
   },
   "logo": {
     "label": "Imane, retour en haut"
@@ -36,7 +35,8 @@
     "book": "Me réserver",
     "tracklist": "Pistes",
     "tracklistSubtitle": "Posez l'aiguille",
-    "playing": "En lecture"
+    "playing": "En lecture",
+    "resume": "Voir mon CV"
   },
   "acts": {
     "subtitle": "Communauté et leadership"
@@ -45,10 +45,14 @@
     "description": "Toujours à la recherche de la prochaine piste : nouveaux projets, idées créatives ou opportunités. Appuie sur play et dis bonjour.",
     "email": "M'écrire",
     "linkedin": "Linkedin",
-    "github": "Github"
+    "github": "Github",
+    "resume": "Album complet"
   },
   "footer": {
-    "copyright" : "Pressé à Ottawa/Gatineau ~ © 2026 Imane Moussa Marou",
+    "copyright": "Pressé à Ottawa/Gatineau ~ © 2026 Imane Moussa Marou",
     "stack": "Conçu avec React, Vite et Typescript"
+  },
+  "crate": {
+    "subtitle": "Pull a record to read its liner notes"
   }
 }

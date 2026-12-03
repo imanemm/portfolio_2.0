@@ -4,8 +4,8 @@ import { useTranslation } from 'react-i18next'
 const titleColors = {
   red: 'text-red [text-shadow:4px_4px_0_var(--color-navy)] dark:[text-shadow:4px_4px_0_var(--color-red-block)]',
   ink: 'text-ink [text-shadow:4px_4px_0_var(--color-red-block)]',
-  navy: 'text-navy [text-shadow:4px_4px_0_var(--color-red-block)] dark:text-sky',
-  sky: 'text-sky [text-shadow:4px_4px_0_var(--color-red-block)]',
+  navy: 'text-navy [text-shadow:4px_4px_0_#FAE3AC]',
+  sky: 'text-sky [text-shadow:4px_4px_0_#FAE3AC]',
   cream: 'text-[#FAE3AC] [text-shadow:4px_4px_0_var(--color-red-block)]',
 }
 

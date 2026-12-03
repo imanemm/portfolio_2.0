@@ -10,8 +10,7 @@
     "toFrench": "Side B ~ FR",
     "toEnglish": "Side A ~ EN",
     "toNight": "Night show",
-    "toDay": "Day Show",
-    "resume": "View resume"
+    "toDay": "Day Show"
   },
   "logo": {
     "label": "Imane, back to top"
@@ -36,7 +35,8 @@
     "book": "Book me",
     "tracklist": "Tracklist",
     "tracklistSubtitle": "Drop the needle",
-    "playing": "Playing"
+    "playing": "Playing",
+    "resume": "View resume"
   },
   "acts": {
     "subtitle": "Community and leadership"
@@ -45,10 +45,14 @@
     "description": "Always looking for the next track: new projects, creative ideas or opportunities. Hit play and say hi.",
     "email": "Email me",
     "linkedin": "Linkedin",
-    "github": "Github"
+    "github": "Github",
+    "resume": "Full album"
   },
   "footer": {
-    "copyright" : "Pressed in Ottawa/Gatineau ~ © 2026 Imane Moussa Marou",
+    "copyright": "Pressed in Ottawa/Gatineau ~ © 2026 Imane Moussa Marou",
     "stack": "Built with React, Vite and Typescript"
+  }, 
+  "crate": {
+    "subtitle": "Pull a record to read its liner notes"
   }
 }

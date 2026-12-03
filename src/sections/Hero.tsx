@@ -1,17 +1,16 @@
 import { useTranslation } from 'react-i18next'
 import Tracklist from '../components/Tracklist'
 
-
 function Hero() {
   const { t } = useTranslation()
 
   return (
     <section
       id="top"
-      className="flex min-h-[calc(100svh-var(--header-h))] flex-wrap justify-center gap-4 px-16 py-24 "
+      className="flex min-h-[calc(100svh-var(--header-h))] flex-wrap justify-center gap-4 border-2 border-[#1C1A17] px-16 pt-4"
     >
       <div className="mx-10 my-10 w-1/2 max-w-3xl p-12 text-left">
-        <span className="w-max mb-4 flex -rotate-6 flex-wrap border-[3px] border-ink bg-navy px-4 py-2 font-mono text-xs font-bold text-[#FAE3AC] uppercase">
+        <span className="mb-4 flex w-max -rotate-6 flex-wrap border-[3px] border-ink bg-navy px-4 py-2 font-mono text-xs font-bold text-[#FAE3AC] uppercase">
           <span className="mr-2 inline-block h-4 w-4 rounded-full bg-red"></span>
           {t('hero.nowPlaying')}
         </span>
@@ -28,6 +27,9 @@ function Hero() {
             className="inline-flex items-center gap-2 border-4 border-ink bg-red-block px-6 py-3 font-display text-[#FAE3AC] shadow-[6px_6px_0_var(--color-ink)] transition-colors hover:text-[#FAE3AC] hover:opacity-80"
           >
             {t('hero.projects')}
+          </a>
+          <a href="" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 border-4 border-ink shadow-[6px_6px_0_var(--color-ink)] px-6 py-3 font-display text-[#1C1A17] transition-colors bg-sky hover:opacity-80">
+            {t('hero.resume')}
           </a>
           <a
             href="#book"
