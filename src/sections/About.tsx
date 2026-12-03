@@ -8,7 +8,7 @@ function About() {
   const { t } = useTranslation()
 
   return (
-    <section id="about" aria-labelledby="about-title" className="w-full bg-navy px-8 py-24">
+    <section id="about" aria-labelledby="about-title" className="w-full bg-navy px-8 py-24 border-2 border-black">
       <div className="mx-auto flex max-w-7xl flex-col gap-12 lg:flex-row lg:items-start">
         <div className="min-w-0 flex-[1.4]">
           <SectionHeading id="about" tone="onColor" color="cream" />
