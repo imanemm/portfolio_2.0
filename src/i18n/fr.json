@@ -1,0 +1,54 @@
+{
+  "nav": {
+    "about": "Notes de pochette",
+    "tour": "Dates de tournée",
+    "crate": "Le bac",
+    "acts": "Premières parties",
+    "book": "Réservez-moi"
+  },
+  "toggles": {
+    "toFrench": "Face B ~ FR",
+    "toEnglish": "Face A ~ EN",
+    "toNight": "Spectable de nuit",
+    "toDay": "Spectable de jour",
+    "resume": "Voir mon CV"
+  },
+  "logo": {
+    "label": "Imane, retour en haut"
+  },
+  "about": {
+    "p1": "Salut, je m'appelle Imane, mais tu peux m'appeler Manie. Je suis en troisième année de génie logiciel (coop) à l'Université d'Ottawa, et Java est ma tonalité préférée.",
+    "p2": "J'adore apprendre et explorer de nouvelles technologies, surtout le développement de jeux et le développement full-stack. J'aime aussi rassembler les gens, comme en lançant une section ColorStack à l'Université d'Ottawa.",
+    "p3": "Je suis toujours partante pour de nouvelles expériences, des conférences tech à l'apprentissage de la simulation spatiale avec Orbit North.",
+    "p4": "En dehors du travail, j'apprends la guitare électrique, je chante au karaoké, je fais du pixel art et je cherche le meilleur bubble tea d'Ottawa.",
+    "credits": "Crédits"
+  },
+  "tour": {
+    "p1": "La où j'ai joué",
+    "nowTouring": "En tournée"
+  },
+  "hero": {
+    "title": "Imane Moussa Marou",
+    "subtitle": "Alias Manie ~ Génie logiciel ~ uOttawa",
+    "p1": "J'écris du code comme je fais mes playlists : avec soin, curiosité et un brin de personnalité.",
+    "nowPlaying": "En lecture",
+    "projects": "Fouiller mes projects",
+    "book": "Me réserver",
+    "tracklist": "Pistes",
+    "tracklistSubtitle": "Posez l'aiguille",
+    "playing": "En lecture"
+  },
+  "acts": {
+    "subtitle": "Communauté et leadership"
+  },
+  "book": {
+    "description": "Toujours à la recherche de la prochaine piste : nouveaux projets, idées créatives ou opportunités. Appuie sur play et dis bonjour.",
+    "email": "M'écrire",
+    "linkedin": "Linkedin",
+    "github": "Github"
+  },
+  "footer": {
+    "copyright" : "Pressé à Ottawa/Gatineau ~ © 2026 Imane Moussa Marou",
+    "stack": "Conçu avec React, Vite et Typescript"
+  }
+}

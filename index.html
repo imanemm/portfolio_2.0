@@ -8,8 +8,28 @@
       href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
       rel="stylesheet"
     />
+    <script>
+      try {
+        const savedTheme = localStorage.getItem('theme')
+        let useDark
+
+        if (savedThme !== null) {
+          useDark = savedTheme === 'dark'
+        } else {
+          useDark = window.matchMedia('(prefers-color-scheme: dark)').matches
+        }
+
+        if (useDark) {
+          document.documentElement.dataset.theme = 'dark'
+        } else {
+          document.documentElement.dataset.theme = 'light'
+        }
+      } catch (e) {
+        // localStorage is not available, keep the default light theme
+      }
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>portfolio</title>
+    <title>Imane Moussa Marou</title>
   </head>
   <body>
     <div id="root"></div>

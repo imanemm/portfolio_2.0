@@ -9,18 +9,37 @@
   --color-muted: var(--muted);
   --color-red: var(--red);
   --color-red-block: #d12128;
+  --color-red-light: #ff8a7f;
   --color-navy: #01344f;
   --color-sky: #9cc5c1;
   --font-display: 'Alfa Slab One', serif;
   --font-mono: 'Space Mono', monospace;
   --font-sans: 'DM Sans', system-ui, sans-serif;
 }
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  section[id] {
+    scroll-margin-top: var(--header-h);
+  }
+}
+
 :root {
   --bg: #fae3ac;
   --surface: #fff3d6;
   --ink: #1c1a17;
   --muted: #3d352c;
   --red: #d12128;
+  --header-h: 5rem;
 }
 
 [data-theme='dark'] {
@@ -29,4 +48,8 @@
   --ink: #fae3ac;
   --muted: #e3cf9f;
   --red: #ff7468;
+}
+
+body {
+  @apply bg-bg font-sans text-ink;
 }

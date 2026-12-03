@@ -1,0 +1,54 @@
+{
+  "nav": {
+    "about": "Liner notes",
+    "tour": "Tour dates",
+    "crate": "The Crate",
+    "acts": "Opening acts",
+    "book": "Book me"
+  },
+  "toggles": {
+    "toFrench": "Side B ~ FR",
+    "toEnglish": "Side A ~ EN",
+    "toNight": "Night show",
+    "toDay": "Day Show",
+    "resume": "View resume"
+  },
+  "logo": {
+    "label": "Imane, back to top"
+  },
+  "about": {
+    "p1": "Hi, I'm Imane, but you can call me Manie. I'm a third-year software engineering co-op student at the University of Ottawa, and Java is my home key.",
+    "p2": "I love learning and exploring new technologies, especially game and full-stack development. I also love bringing communities together, like starting a ColorStack chapter at uOttawa.",
+    "p3": "I'm always up for new experiences, from tech conferences to learning spatial simulation with Orbit North.",
+    "p4": "Off the clock, I'm learning electric guitar, singing karaoke, making pixel art and hunting for the best boba in Ottawa.",
+    "credits": "Credits"
+  },
+  "tour": {
+    "p1": "Where I've played",
+    "nowTouring": "Now touring"
+  },
+  "hero": {
+    "title": "Imane Moussa Marou",
+    "subtitle": "Aka Manie ~ Software engineering ~ uOttawa",
+    "p1": "I write code the way I make playlists: with care, curiosity and a little personality.",
+    "nowPlaying": "Now playing",
+    "projects": "Flip through my projects",
+    "book": "Book me",
+    "tracklist": "Tracklist",
+    "tracklistSubtitle": "Drop the needle",
+    "playing": "Playing"
+  },
+  "acts": {
+    "subtitle": "Community and leadership"
+  },
+  "book": {
+    "description": "Always looking for the next track: new projects, creative ideas or opportunities. Hit play and say hi.",
+    "email": "Email me",
+    "linkedin": "Linkedin",
+    "github": "Github"
+  },
+  "footer": {
+    "copyright" : "Pressed in Ottawa/Gatineau ~ © 2026 Imane Moussa Marou",
+    "stack": "Built with React, Vite and Typescript"
+  }
+}
