@@ -51,14 +51,6 @@ function Header() {
           >
             {theme === 'dark' ? t('toggles.toDay') : t('toggles.toNight')}
           </button>
-          <a
-            href=""
-            target="_blank"
-            rel="noopener noreferrer"
-            className={`${navButtons} bg-sky text-navy`}
-          >
-            <span>{t('toggles.resume')}</span>
-          </a>
         </div>
       </div>
     </header>
