@@ -17,7 +17,7 @@ function Header() {
   }
 
   const navButtons =
-    'inline-flex min-h-11 items-center border-2 border-ink px-8 py-2 font-bold rounded-2xl text-sm'
+    'inline-flex min-h-11 items-center border-2 border-ink px-4 py-2 font-bold rounded-3xl text-sm hover:opacity-80'
 
   return (
     <header className="sticky top-0 z-50 border-b-2 border-ink bg-bg">
@@ -51,6 +51,11 @@ function Header() {
           >
             {theme === 'dark' ? t('toggles.toDay') : t('toggles.toNight')}
           </button>
+          <a href="" target="_blank" rel="noopener noreferrer" className={`${navButtons} bg-sky text-navy`}>
+            <span>
+              {t('toggles.resume')}
+            </span>
+          </a>
         </div>
       </div>
     </header>

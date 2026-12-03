@@ -1,8 +1,43 @@
+import { useTranslation } from 'react-i18next'
+import Tracklist from '../components/Tracklist'
+
+
 function Hero() {
+  const { t } = useTranslation()
+
   return (
-    <section id="top" className="min-h-[calc(100svh-var(--header-h))]">
-      <h1 className="font-display text-red">Imane Moussa Marou</h1>
-      <p className="text-muted">Software Engineering - uOttawa</p>
+    <section
+      id="top"
+      className="flex min-h-[calc(100svh-var(--header-h))] flex-wrap justify-center gap-4 px-16 py-24 "
+    >
+      <div className="mx-10 my-10 w-1/2 max-w-3xl p-12 text-left">
+        <span className="w-max mb-4 flex -rotate-6 flex-wrap border-[3px] border-ink bg-navy px-4 py-2 font-mono text-xs font-bold text-[#FAE3AC] uppercase">
+          <span className="mr-2 inline-block h-4 w-4 rounded-full bg-red"></span>
+          {t('hero.nowPlaying')}
+        </span>
+        <h1 className="mt-1.5 font-display text-[clamp(84px,10vw,96px)] leading-none text-red uppercase [text-shadow:6px_6px_0_var(--color-navy)] dark:[text-shadow:6px_6px_0_var(--color-red-block)]">
+          {t('hero.title')}
+        </h1>
+        <h3 className="mt-2 font-mono text-lg font-bold tracking-wider text-ink uppercase">
+          {t('hero.subtitle')}
+        </h3>
+        <p className="mt-6 font-sans text-lg leading-relaxed text-ink">{t('hero.p1')}</p>
+        <div className="mt-6 flex flex-wrap gap-4">
+          <a
+            href="#crate"
+            className="inline-flex items-center gap-2 border-4 border-ink bg-red-block px-6 py-3 font-display text-[#FAE3AC] shadow-[6px_6px_0_var(--color-ink)] transition-colors hover:text-[#FAE3AC] hover:opacity-80"
+          >
+            {t('hero.projects')}
+          </a>
+          <a
+            href="#book"
+            className="inline-flex items-center gap-2 border-4 border-ink px-6 py-3 font-display text-ink transition-colors hover:bg-navy hover:text-[#FAE3AC] hover:opacity-80"
+          >
+            {t('hero.book')}
+          </a>
+        </div>
+      </div>
+      <Tracklist />
     </section>
   )
 }

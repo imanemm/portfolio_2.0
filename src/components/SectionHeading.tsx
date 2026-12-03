@@ -5,6 +5,7 @@ const titleColors = {
   red: 'text-red [text-shadow:4px_4px_0_var(--color-navy)] dark:[text-shadow:4px_4px_0_var(--color-red-block)]',
   ink: 'text-ink [text-shadow:4px_4px_0_var(--color-red-block)]',
   navy: 'text-navy [text-shadow:4px_4px_0_var(--color-red-block)] dark:text-sky',
+  sky: 'text-sky [text-shadow:4px_4px_0_var(--color-red-block)]',
   cream: 'text-[#FAE3AC] [text-shadow:4px_4px_0_var(--color-red-block)]',
 }
 
@@ -27,7 +28,7 @@ function SectionHeading({ id, subtitle, tone = 'default', color }: SectionHeadin
 
   return (
     <div className="mb-10">
-      <p className={`font-mono text-sm tracking-normal ${onColor ? 'text-[#FAE3AC]' : 'text-red'}`}>
+      <p className={`font-mono text-lg tracking-normal ${onColor ? 'text-[#FAE3AC]' : 'text-red'}`}>
         {section.track}
       </p>
       <h2
