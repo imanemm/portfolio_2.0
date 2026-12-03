@@ -6,7 +6,7 @@ function Book() {
   return (
     <section
       id="book"
-      className="flex flex-wrap justify-between border-t-2 border-black bg-navy px-8 py-24"
+      className="flex flex-wrap justify-between border-t-2 border-[#1C1A17] bg-navy px-8 py-24"
     >
       <div className="flex w-full flex-col px-16">
         <SectionHeading id="book" color="sky" />

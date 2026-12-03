@@ -7,7 +7,7 @@ function Hero() {
   return (
     <section
       id="top"
-      className="flex min-h-[calc(100svh-var(--header-h))] flex-wrap justify-center gap-4 border-2 border-black px-16 py-24"
+      className="flex min-h-[calc(100svh-var(--header-h))] flex-wrap justify-center gap-4 border-2 border-[#1C1A17] px-16 py-24"
     >
       <div className="mx-10 my-10 w-1/2 max-w-3xl p-12 text-left">
         <span className="mb-4 flex w-max -rotate-6 flex-wrap border-[3px] border-ink bg-navy px-4 py-2 font-mono text-xs font-bold text-[#FAE3AC] uppercase">

@@ -11,7 +11,7 @@ function About() {
     <section
       id="about"
       aria-labelledby="about-title"
-      className="w-full border-2 border-black bg-navy px-8 py-24"
+      className="w-full border-2 border-[#1C1A17] bg-navy px-8 py-24"
     >
       <div className="mx-auto flex max-w-7xl flex-col gap-12 lg:flex-row lg:items-start">
         <div className="min-w-0 flex-[1.4]">

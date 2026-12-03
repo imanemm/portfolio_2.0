@@ -51,5 +51,8 @@
   "footer": {
     "copyright": "Pressé à Ottawa/Gatineau ~ © 2026 Imane Moussa Marou",
     "stack": "Conçu avec React, Vite et Typescript"
+  },
+  "crate": {
+    "subtitle": "Pull a record to read its liner notes"
   }
 }
