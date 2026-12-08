@@ -16,7 +16,9 @@ function Tour() {
       <div className="mx-auto max-w-7xl">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <SectionHeading id="tour" color="red" />
-          <p className="mb-10 font-mono text-lg font-bold text-muted uppercase">{t('tour.p1')}</p>
+          <p className="-mt-8 mb-10 font-mono font-bold tracking-wider text-muted uppercase">
+            {t('tour.p1')}
+          </p>
         </div>
 
         <div className="border-4 border-ink bg-surface">

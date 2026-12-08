@@ -15,25 +15,25 @@ function Acts() {
 
   return (
     <section id="acts" className="flex flex-col border-2 border-[#1C1A17] bg-sky px-8 py-24">
-      <div className="px-16">
+      <div className="mx-auto max-w-7xl">
         <SectionHeading id="acts" />
-        <h3 className="font-mono text-lg tracking-wider text-navy uppercase">
+        <h3 className="-mt-6 font-mono text-lg tracking-wider text-navy uppercase">
           {t('acts.subtitle')}
         </h3>
-      </div>
-      <div className="mt-10 flex w-full flex-wrap justify-center gap-2">
-        {acts.map(({ id, name, role, when, note, styleChoice }) => (
-          <div
-            key={id}
-            className={`gap 4 m-4 flex w-1/4 flex-col gap-1 border-6 border-ink px-4 py-4 shadow-[6px_6px_0_var(--color-ink)] ${styleClasses[styleChoice ?? 'cream']}`}
-          >
-            <span className="relative -top-10 left-1/4 h-10 w-30 -rotate-6 items-center justify-center border border-[#1C1A17] bg-yellow-200 opacity-50"></span>
-            <p className="font-mono text-sm uppercase">{localize(when)}</p>
-            <h3 className="font-display text-2xl">{localize(name)}</h3>
-            <p className="text-smuppercase font-mono">{localize(role)}</p>
-            <p className="font-sans">{localize(note)}</p>
-          </div>
-        ))}
+        <div className="mt-10 flex w-full flex-col flex-wrap justify-center gap-2 lg:flex-row">
+          {acts.map(({ id, name, role, when, note, styleChoice }) => (
+            <div
+              key={id}
+              className={`mx-auto my-4 flex w-full flex-col gap-4 border-6 border-ink px-4 py-4 shadow-[6px_6px_0_var(--color-ink)] lg:w-1/4 ${styleClasses[styleChoice ?? 'cream']}`}
+            >
+              <span className="relative -top-10 left-1/4 h-10 w-30 -rotate-6 items-center justify-center border border-[#1C1A17] bg-yellow-200 opacity-50"></span>
+              <p className="font-mono text-sm uppercase">{localize(when)}</p>
+              <h3 className="font-display text-2xl">{localize(name)}</h3>
+              <p className="text-smuppercase font-mono">{localize(role)}</p>
+              <p className="font-sans">{localize(note)}</p>
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   )
