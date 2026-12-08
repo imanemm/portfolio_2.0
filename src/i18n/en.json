@@ -49,7 +49,7 @@
     "resume": "Full album"
   },
   "footer": {
-    "copyright": "Pressed in Ottawa/Gatineau ~ © 2026 Imane Moussa Marou",
+    "copyright": "Pressed in Ottawa · © {{year}} Imane Moussa Marou",
     "stack": "Built with React, Vite and Typescript"
   },
   "crate": {
