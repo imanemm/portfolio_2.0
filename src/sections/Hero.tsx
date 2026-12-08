@@ -20,11 +20,13 @@ function Hero() {
         <h3 className="mt-2 font-mono text-sm font-bold tracking-wider text-ink uppercase lg:text-sm xl:text-lg">
           {t('hero.subtitle')}
         </h3>
-        <p className="mt-6 font-sans lg:text-sm xl:text-lg leading-relaxed text-ink">{t('hero.p1')}</p>
+        <p className="mt-6 font-sans leading-relaxed text-ink lg:text-sm xl:text-lg">
+          {t('hero.p1')}
+        </p>
         <div className="mt-6 flex flex-wrap gap-4">
           <a
             href="#crate"
-            className="inline-flex items-center gap-2 border-4 border-ink bg-red-block px-6 py-3 font-display text-xs lg:text-sm xl:text-lg text-[#FAE3AC] shadow-[6px_6px_0_var(--color-ink)] transition-colors hover:text-[#FAE3AC] hover:opacity-80"
+            className="inline-flex items-center gap-2 border-4 border-ink bg-red-block px-6 py-3 font-display text-xs text-[#FAE3AC] shadow-[6px_6px_0_var(--color-ink)] transition-colors hover:text-[#FAE3AC] hover:opacity-80 lg:text-sm xl:text-lg"
           >
             {t('hero.projects')}
           </a>
@@ -32,13 +34,13 @@ function Hero() {
             href=""
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 border-4 border-ink bg-sky px-6 py-3 font-display text-xs lg:text-sm xl:text-lg text-[#1C1A17] shadow-[6px_6px_0_var(--color-ink)] transition-colors hover:opacity-80"
+            className="inline-flex items-center gap-2 border-4 border-ink bg-sky px-6 py-3 font-display text-xs text-[#1C1A17] shadow-[6px_6px_0_var(--color-ink)] transition-colors hover:opacity-80 lg:text-sm xl:text-lg"
           >
             {t('hero.resume')}
           </a>
           <a
             href="#book"
-            className="inline-flex items-center gap-2 border-4 border-ink px-6 py-3 font-display text-xs lg:text-sm xl:text-lg text-ink transition-colors hover:bg-navy hover:text-[#FAE3AC] hover:opacity-80"
+            className="inline-flex items-center gap-2 border-4 border-ink px-6 py-3 font-display text-xs text-ink transition-colors hover:bg-navy hover:text-[#FAE3AC] hover:opacity-80 lg:text-sm xl:text-lg"
           >
             {t('hero.book')}
           </a>

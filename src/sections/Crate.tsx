@@ -19,7 +19,7 @@ function Crate() {
     >
       <div className="mx-auto max-w-7xl">
         <SectionHeading id="crate" tone="onColor" color="navy" />
-        <p className="-mt-6 font-mono text-sm tracking-wider text-[#FAE3AC] uppercase">
+        <p className="-mt-6 font-mono font-bold tracking-wider text-[#FAE3AC] uppercase">
           {t('crate.subtitle')}
         </p>
 
@@ -34,8 +34,8 @@ function Crate() {
           ))}
         </div>
 
-        <div className="mt-16 flex flex-col gap-40 border-4 border-ink bg-surface p-8 text-ink shadow-[10px_10px_0_var(--color-navy)] md:flex-row md:items-center">
-          <div inert className="w-48 shrink-0">
+        <div className="mt-16 flex flex-col gap-10 border-4 border-ink bg-surface p-8 text-ink shadow-[10px_10px_0_var(--color-navy)] md:flex-row md:items-center xl:gap-40">
+          <div inert className="w-48 shrink-0 lg:w-64">
             <RecordSleeve
               key={selected.id}
               project={selected}

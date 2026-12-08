@@ -8,10 +8,10 @@ function Book() {
       id="book"
       className="flex flex-wrap justify-between border-t-2 border-[#1C1A17] bg-navy px-8 py-24"
     >
-      <div className="flex w-full flex-col px-16">
+      <div className="mx-auto flex w-full max-w-7xl flex-col">
         <SectionHeading id="book" color="sky" />
         <p className="mt-2 font-sans text-lg text-[#FAE3AC]">{t('book.description')}</p>
-        <div className="mt-4 flex flex-wrap justify-start gap-4">
+        <div className="mt-4 flex flex-wrap justify-start gap-4 text-sm lg:text-lg font-bold">
           <a href="mailto:moussamimane@gmail.com" target="_blank" rel="noopener noreferrer">
             <span className="mt-4 flex items-center justify-center border-4 border-[#FAE3AC] bg-red-block px-8 py-4 text-[#FAE3AC] hover:opacity-80">
               {t('book.email')}
