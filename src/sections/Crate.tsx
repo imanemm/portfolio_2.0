@@ -12,10 +12,16 @@ function Crate() {
   const selected = projects.find((p) => p.id === selectedId) ?? projects[0]
 
   return (
-    <section id="crate" aria-labelledby="crate-title" className="border-y-4 border-ink bg-red-block px-8 py-24">
+    <section
+      id="crate"
+      aria-labelledby="crate-title"
+      className="border-y-4 border-ink bg-red-block px-8 py-24"
+    >
       <div className="mx-auto max-w-7xl">
         <SectionHeading id="crate" tone="onColor" color="navy" />
-        <p className="-mt-6 font-mono text-sm tracking-wider text-[#FAE3AC] uppercase">{t('crate.subtitle')}</p>
+        <p className="-mt-6 font-mono text-sm tracking-wider text-[#FAE3AC] uppercase">
+          {t('crate.subtitle')}
+        </p>
 
         <div className="mt-10 flex flex-wrap justify-around gap-6 border-[3px] border-[#FAE3AC] bg-[#1C1A17] p-6">
           {projects.map((project) => (
@@ -30,7 +36,12 @@ function Crate() {
 
         <div className="mt-16 flex flex-col gap-40 border-4 border-ink bg-surface p-8 text-ink shadow-[10px_10px_0_var(--color-navy)] md:flex-row md:items-center">
           <div inert className="w-48 shrink-0">
-            <RecordSleeve key={selected.id} project={selected} selected={false} onSelect={() => {}} />
+            <RecordSleeve
+              key={selected.id}
+              project={selected}
+              selected={false}
+              onSelect={() => {}}
+            />
           </div>
 
           <div className="flex min-w-0 flex-1 flex-col gap-4">
